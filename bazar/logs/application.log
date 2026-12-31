@@ -1,0 +1,1103 @@
+2026-12-29T19:35:17.573-06:00  INFO 9973 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 9973 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T19:35:17.577-06:00  INFO 9973 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T19:35:17.641-06:00  INFO 9973 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T19:35:17.642-06:00  INFO 9973 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T19:35:18.712-06:00  INFO 9973 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T19:35:18.811-06:00  INFO 9973 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 85 ms. Found 4 JPA repository interfaces.
+2026-12-29T19:35:19.630-06:00  INFO 9973 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T19:35:19.645-06:00  INFO 9973 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T19:35:19.646-06:00  INFO 9973 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T19:35:19.683-06:00  INFO 9973 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2040 ms
+2026-12-29T19:35:19.917-06:00  INFO 9973 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T19:35:19.982-06:00  INFO 9973 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T19:35:20.597-06:00  INFO 9973 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T19:35:20.637-06:00  INFO 9973 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T19:35:21.736-06:00  WARN 9973 --- [bazar] [restartedMain] org.hibernate.orm.jdbc.error             : HHH000247: ErrorCode: 0, SQLState: 08S01
+2026-12-29T19:35:21.737-06:00  WARN 9973 --- [bazar] [restartedMain] org.hibernate.orm.jdbc.error             : Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+2026-12-29T19:35:21.738-06:00  WARN 9973 --- [bazar] [restartedMain] org.hibernate.orm.jdbc                   : HHH100046: Could not obtain connection to query JDBC database metadata
+
+org.hibernate.exception.JDBCConnectionException: Unable to obtain isolated JDBC connection [Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.] [n/a]
+	at org.hibernate.exception.internal.SQLStateConversionDelegate.convert(SQLStateConversionDelegate.java:80) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:34) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:115) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:101) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:51) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:366) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironment(JdbcEnvironmentInitiator.java:143) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:120) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:80) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:133) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:260) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:235) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:212) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:44) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:251) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:203) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:180) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1388) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1468) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1450) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1862) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1811) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:433) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1353) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-4.1.2.jar:4.1.2]
+	at com.granbazar.bazar.BazarApplication.main(BazarApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:40) ~[spring-boot-devtools-4.1.2.jar:4.1.2]
+Caused by: com.mysql.cj.jdbc.exceptions.CommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at com.mysql.cj.jdbc.exceptions.SQLError.createCommunicationsException(SQLError.java:165) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:55) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:840) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.<init>(ConnectionImpl.java:416) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.getInstance(ConnectionImpl.java:237) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.jdbc.NonRegisteringDriver.connect(NonRegisteringDriver.java:180) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:373) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:210) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:576) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:97) ~[HikariCP-7.0.2.jar:na]
+	at com.zaxxer.hikari.HikariDataSource.getConnection(HikariDataSource.java:111) ~[HikariCP-7.0.2.jar:na]
+	at org.hibernate.engine.jdbc.connections.internal.DataSourceConnectionProvider.getConnection(DataSourceConnectionProvider.java:149) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator$ConnectionProviderJdbcConnectionAccess.obtainConnection(JdbcEnvironmentInitiator.java:508) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.resource.transaction.backend.jdbc.internal.JdbcIsolationDelegate.delegateWork(JdbcIsolationDelegate.java:48) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	... 42 common frames omitted
+Caused by: com.mysql.cj.exceptions.CJCommunicationsException: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[na:na]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[na:na]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:52) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:95) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createException(ExceptionFactory.java:140) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.exceptions.ExceptionFactory.createCommunicationsException(ExceptionFactory.java:156) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:79) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.NativeSession.connect(NativeSession.java:142) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.connectOneTryOnly(ConnectionImpl.java:964) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:828) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	... 55 common frames omitted
+Caused by: java.net.ConnectException: Conexión rehusada
+	at java.base/sun.nio.ch.Net.pollConnect(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.pollConnectNow(Net.java:684) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.timedFinishConnect(NioSocketImpl.java:547) ~[na:na]
+	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:602) ~[na:na]
+	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:351) ~[na:na]
+	at java.base/java.net.Socket.connect(Socket.java:633) ~[na:na]
+	at com.mysql.cj.protocol.StandardSocketFactory.connect(StandardSocketFactory.java:144) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	at com.mysql.cj.protocol.a.NativeSocketConnection.connect(NativeSocketConnection.java:53) ~[mysql-connector-j-9.7.0.jar:9.7.0]
+	... 58 common frames omitted
+
+2026-12-29T19:35:21.748-06:00 ERROR 9973 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Failed to initialize JPA EntityManagerFactory: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2026-12-29T19:35:21.750-06:00  WARN 9973 --- [bazar] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+2026-12-29T19:35:21.757-06:00  INFO 9973 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-12-29T19:35:21.786-06:00  INFO 9973 --- [bazar] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-12-29T19:35:21.819-06:00 ERROR 9973 --- [bazar] [restartedMain] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'entityManagerFactory' defined in class path resource [org/springframework/boot/hibernate/autoconfigure/HibernateJpaConfiguration.class]: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1815) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:601) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:523) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:333) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:331) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:201) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:977) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:621) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.web.server.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:131) ~[spring-boot-web-server-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:744) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:433) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:309) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1353) ~[spring-boot-4.1.2.jar:4.1.2]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1342) ~[spring-boot-4.1.2.jar:4.1.2]
+	at com.granbazar.bazar.BazarApplication.main(BazarApplication.java:10) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.boot.devtools.restart.RestartLauncher.run(RestartLauncher.java:40) ~[spring-boot-devtools-4.1.2.jar:4.1.2]
+Caused by: org.hibernate.service.spi.ServiceException: Unable to create requested service [org.hibernate.engine.jdbc.env.spi.JdbcEnvironment] due to: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:273) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.initializeService(AbstractServiceRegistryImpl.java:235) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.getService(AbstractServiceRegistryImpl.java:212) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.model.relational.Database.<init>(Database.java:44) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.getDatabase(InFlightMetadataCollectorImpl.java:251) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.internal.InFlightMetadataCollectorImpl.<init>(InFlightMetadataCollectorImpl.java:203) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.model.process.spi.MetadataBuildingProcess.complete(MetadataBuildingProcess.java:180) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.metadata(EntityManagerFactoryBuilderImpl.java:1388) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.populateSessionFactoryBuilder(EntityManagerFactoryBuilderImpl.java:1468) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.jpa.boot.internal.EntityManagerFactoryBuilderImpl.build(EntityManagerFactoryBuilderImpl.java:1450) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.springframework.orm.jpa.vendor.SpringHibernateJpaPersistenceProvider.createContainerEntityManagerFactory(SpringHibernateJpaPersistenceProvider.java:93) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.createNativeEntityManagerFactory(LocalContainerEntityManagerFactoryBean.java:443) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.buildNativeEntityManagerFactory(AbstractEntityManagerFactoryBean.java:436) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.afterPropertiesSet(AbstractEntityManagerFactoryBean.java:411) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.orm.jpa.LocalContainerEntityManagerFactoryBean.afterPropertiesSet(LocalContainerEntityManagerFactoryBean.java:419) ~[spring-orm-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.invokeInitMethods(AbstractAutowireCapableBeanFactory.java:1862) ~[spring-beans-7.0.10.jar:7.0.10]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.initializeBean(AbstractAutowireCapableBeanFactory.java:1811) ~[spring-beans-7.0.10.jar:7.0.10]
+	... 20 common frames omitted
+Caused by: org.hibernate.HibernateException: Unable to determine Dialect without JDBC metadata (please set 'jakarta.persistence.jdbc.url' for common cases or 'hibernate.dialect' when a custom Dialect implementation must be provided)
+	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.determineDialect(DialectFactoryImpl.java:190) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.dialect.internal.DialectFactoryImpl.buildDialect(DialectFactoryImpl.java:86) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentWithDefaults(JdbcEnvironmentInitiator.java:200) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironmentUsingJdbcMetadata(JdbcEnvironmentInitiator.java:452) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.getJdbcEnvironment(JdbcEnvironmentInitiator.java:143) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:120) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.engine.jdbc.env.internal.JdbcEnvironmentInitiator.initiateService(JdbcEnvironmentInitiator.java:80) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.boot.registry.internal.StandardServiceRegistryImpl.initiateService(StandardServiceRegistryImpl.java:133) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	at org.hibernate.service.internal.AbstractServiceRegistryImpl.createService(AbstractServiceRegistryImpl.java:260) ~[hibernate-core-7.4.13.Final.jar:7.4.13.Final]
+	... 36 common frames omitted
+
+2026-12-29T19:36:05.115-06:00  INFO 10747 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 10747 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T19:36:05.120-06:00  INFO 10747 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T19:36:05.181-06:00  INFO 10747 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T19:36:05.181-06:00  INFO 10747 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T19:36:06.152-06:00  INFO 10747 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T19:36:06.241-06:00  INFO 10747 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 75 ms. Found 4 JPA repository interfaces.
+2026-12-29T19:36:06.960-06:00  INFO 10747 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T19:36:06.979-06:00  INFO 10747 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T19:36:06.979-06:00  INFO 10747 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T19:36:07.025-06:00  INFO 10747 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1843 ms
+2026-12-29T19:36:07.229-06:00  INFO 10747 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T19:36:07.273-06:00  INFO 10747 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T19:36:07.708-06:00  INFO 10747 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T19:36:07.737-06:00  INFO 10747 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T19:36:07.924-06:00  INFO 10747 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@426d960e
+2026-12-29T19:36:07.928-06:00  INFO 10747 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T19:36:07.993-06:00  WARN 10747 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T19:36:08.012-06:00  INFO 10747 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T19:36:09.173-06:00  INFO 10747 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T19:36:09.183-06:00  INFO 10747 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T19:36:09.269-06:00  INFO 10747 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T19:36:09.580-06:00  WARN 10747 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T19:36:09.970-06:00  INFO 10747 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T19:36:09.976-06:00  INFO 10747 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.663 seconds (process running for 6.345)
+2026-12-29T19:36:41.779-06:00  INFO 10747 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T19:36:41.780-06:00  INFO 10747 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T19:36:41.782-06:00  INFO 10747 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-29T19:36:41.999-06:00  INFO 10747 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente a guardar com.granbazar.bazar.model.Customer@6d7ed50
+2026-12-29T19:38:05.421-06:00  INFO 10747 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T19:38:05.425-06:00  INFO 10747 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T19:38:05.429-06:00  INFO 10747 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T19:38:05.433-06:00  INFO 10747 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T19:38:05.441-06:00  INFO 10747 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T19:38:10.286-06:00  INFO 10987 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 10987 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T19:38:10.290-06:00  INFO 10987 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T19:38:10.348-06:00  INFO 10987 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T19:38:10.348-06:00  INFO 10987 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T19:38:11.314-06:00  INFO 10987 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T19:38:11.391-06:00  INFO 10987 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 68 ms. Found 4 JPA repository interfaces.
+2026-12-29T19:38:11.997-06:00  INFO 10987 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T19:38:12.016-06:00  INFO 10987 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T19:38:12.017-06:00  INFO 10987 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T19:38:12.061-06:00  INFO 10987 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1711 ms
+2026-12-29T19:38:12.302-06:00  INFO 10987 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T19:38:12.366-06:00  INFO 10987 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T19:38:12.870-06:00  INFO 10987 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T19:38:12.930-06:00  INFO 10987 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T19:38:13.117-06:00  INFO 10987 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2ee9552
+2026-12-29T19:38:13.119-06:00  INFO 10987 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T19:38:13.203-06:00  WARN 10987 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T19:38:13.227-06:00  INFO 10987 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T19:38:14.475-06:00  INFO 10987 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T19:38:14.488-06:00  INFO 10987 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T19:38:14.589-06:00  INFO 10987 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T19:38:14.932-06:00  WARN 10987 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T19:38:15.453-06:00  INFO 10987 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T19:38:15.460-06:00  INFO 10987 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.888 seconds (process running for 6.583)
+2026-12-29T19:38:38.211-06:00  INFO 10987 --- [bazar] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T19:38:38.212-06:00  INFO 10987 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T19:38:38.214-06:00  INFO 10987 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T19:38:38.403-06:00  INFO 10987 --- [bazar] [http-nio-8081-exec-1] c.g.bazar.service.CustomerService        : Cliente a guardar com.granbazar.bazar.model.Customer@e2d88b6
+2026-12-29T19:39:44.621-06:00  INFO 10987 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T19:39:44.625-06:00  INFO 10987 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T19:39:44.630-06:00  INFO 10987 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T19:39:44.634-06:00  INFO 10987 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T19:39:44.648-06:00  INFO 10987 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T19:39:49.845-06:00  INFO 11261 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 11261 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T19:39:49.849-06:00  INFO 11261 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T19:39:49.907-06:00  INFO 11261 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T19:39:49.907-06:00  INFO 11261 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T19:39:50.887-06:00  INFO 11261 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T19:39:50.956-06:00  INFO 11261 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 57 ms. Found 4 JPA repository interfaces.
+2026-12-29T19:39:51.842-06:00  INFO 11261 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T19:39:51.868-06:00  INFO 11261 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T19:39:51.869-06:00  INFO 11261 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T19:39:51.922-06:00  INFO 11261 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2014 ms
+2026-12-29T19:39:52.174-06:00  INFO 11261 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T19:39:52.259-06:00  INFO 11261 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T19:39:52.776-06:00  INFO 11261 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T19:39:52.807-06:00  INFO 11261 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T19:39:52.953-06:00  INFO 11261 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7e605d41
+2026-12-29T19:39:52.954-06:00  INFO 11261 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T19:39:53.060-06:00  WARN 11261 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T19:39:53.083-06:00  INFO 11261 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T19:39:54.261-06:00  INFO 11261 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T19:39:54.271-06:00  INFO 11261 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T19:39:54.351-06:00  INFO 11261 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T19:39:54.617-06:00  WARN 11261 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T19:39:55.029-06:00  INFO 11261 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T19:39:55.035-06:00  INFO 11261 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.925 seconds (process running for 6.678)
+2026-12-29T19:40:11.380-06:00  INFO 11261 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T19:40:11.380-06:00  INFO 11261 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T19:40:11.382-06:00  INFO 11261 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-29T19:40:11.637-06:00  INFO 11261 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente a guardar Customer(idClient=null, name=Juan, lastName=Rulfo, dni=7788998877, sales=null, active=true)
+2026-12-29T19:42:41.918-06:00  INFO 11261 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T19:42:41.922-06:00  INFO 11261 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T19:42:41.926-06:00  INFO 11261 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T19:42:41.930-06:00  INFO 11261 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T19:42:41.937-06:00  INFO 11261 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T19:48:52.612-06:00  INFO 11745 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 11745 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T19:48:52.617-06:00  INFO 11745 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T19:48:52.716-06:00  INFO 11745 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T19:48:52.717-06:00  INFO 11745 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T19:48:53.746-06:00  INFO 11745 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T19:48:53.808-06:00  INFO 11745 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 4 JPA repository interfaces.
+2026-12-29T19:48:54.442-06:00  INFO 11745 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T19:48:54.466-06:00  INFO 11745 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T19:48:54.467-06:00  INFO 11745 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T19:48:54.509-06:00  INFO 11745 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1791 ms
+2026-12-29T19:48:54.719-06:00  INFO 11745 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T19:48:54.764-06:00  INFO 11745 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T19:48:55.235-06:00  INFO 11745 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T19:48:55.261-06:00  INFO 11745 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T19:48:55.432-06:00  INFO 11745 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3d00dc36
+2026-12-29T19:48:55.434-06:00  INFO 11745 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T19:48:55.515-06:00  WARN 11745 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T19:48:55.533-06:00  INFO 11745 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T19:48:56.678-06:00  INFO 11745 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T19:48:56.686-06:00  INFO 11745 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T19:48:56.760-06:00  INFO 11745 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T19:48:57.105-06:00  WARN 11745 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T19:48:57.446-06:00  INFO 11745 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T19:48:57.453-06:00  INFO 11745 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.636 seconds (process running for 6.38)
+2026-12-29T19:49:17.332-06:00  INFO 11745 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T19:49:17.332-06:00  INFO 11745 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T19:49:17.335-06:00  INFO 11745 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T19:49:17.607-06:00  INFO 11745 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente a guardar {"idClient":null,"name":"Gabriel","lastName":"Marquez","dni":"7788998877","sales":null,"active":true}
+2026-12-29T20:00:54.775-06:00  INFO 11745 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:00:54.779-06:00  INFO 11745 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:00:54.783-06:00  INFO 11745 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:00:54.786-06:00  INFO 11745 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:00:54.793-06:00  INFO 11745 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:00:59.408-06:00  INFO 13399 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 13399 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:00:59.417-06:00  INFO 13399 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:00:59.487-06:00  INFO 13399 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:00:59.488-06:00  INFO 13399 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:01:00.450-06:00  INFO 13399 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:01:00.531-06:00  INFO 13399 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 64 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:01:01.157-06:00  INFO 13399 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:01:01.173-06:00  INFO 13399 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:01:01.173-06:00  INFO 13399 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:01:01.209-06:00  INFO 13399 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1720 ms
+2026-12-29T20:01:01.381-06:00  INFO 13399 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:01:01.453-06:00  INFO 13399 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:01:01.951-06:00  INFO 13399 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:01:01.980-06:00  INFO 13399 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:01:02.142-06:00  INFO 13399 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5cd528c1
+2026-12-29T20:01:02.144-06:00  INFO 13399 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:01:02.215-06:00  WARN 13399 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:01:02.236-06:00  INFO 13399 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:01:03.357-06:00  INFO 13399 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:01:03.370-06:00  INFO 13399 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:01:03.476-06:00  INFO 13399 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:01:03.925-06:00  WARN 13399 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:01:04.316-06:00  INFO 13399 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:01:04.323-06:00  INFO 13399 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.589 seconds (process running for 6.251)
+2026-12-29T20:01:22.008-06:00  INFO 13399 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:01:22.008-06:00  INFO 13399 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:01:22.011-06:00  INFO 13399 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-12-29T20:01:22.255-06:00  INFO 13399 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente a guardar {
+  "idClient" : null,
+  "name" : "Barry",
+  "lastName" : "White",
+  "dni" : "7788998877",
+  "sales" : null,
+  "active" : true
+}
+2026-12-29T20:04:06.620-06:00  INFO 13399 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:04:06.623-06:00  INFO 13399 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:04:06.628-06:00  INFO 13399 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:04:06.631-06:00  INFO 13399 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:04:06.641-06:00  INFO 13399 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:04:11.549-06:00  INFO 13603 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 13603 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:04:11.555-06:00  INFO 13603 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:04:11.627-06:00  INFO 13603 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:04:11.627-06:00  INFO 13603 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:04:12.579-06:00  INFO 13603 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:04:12.648-06:00  INFO 13603 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 56 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:04:13.347-06:00  INFO 13603 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:04:13.364-06:00  INFO 13603 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:04:13.365-06:00  INFO 13603 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:04:13.404-06:00  INFO 13603 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1776 ms
+2026-12-29T20:04:13.603-06:00  INFO 13603 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:04:13.651-06:00  INFO 13603 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:04:14.207-06:00  INFO 13603 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:04:14.257-06:00  INFO 13603 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:04:14.554-06:00  INFO 13603 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@79bebdd9
+2026-12-29T20:04:14.558-06:00  INFO 13603 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:04:14.655-06:00  WARN 13603 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:04:14.687-06:00  INFO 13603 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:04:16.199-06:00  INFO 13603 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:04:16.214-06:00  INFO 13603 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:04:16.355-06:00  INFO 13603 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:04:16.843-06:00  WARN 13603 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:04:17.449-06:00  INFO 13603 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:04:17.457-06:00  INFO 13603 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 6.718 seconds (process running for 7.501)
+2026-12-29T20:04:49.079-06:00  INFO 13603 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:04:49.080-06:00  INFO 13603 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:04:49.084-06:00  INFO 13603 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-12-29T20:04:49.287-06:00  INFO 13603 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente a guardar {
+  "idClient" : null,
+  "name" : "John",
+  "lastName" : "Lenon",
+  "dni" : "1025467788",
+  "sales" : null,
+  "active" : true
+}
+2026-12-29T20:04:49.456-06:00  INFO 13603 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente guardado
+2026-12-29T20:05:06.855-06:00  INFO 13603 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:05:06.858-06:00  INFO 13603 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:05:06.863-06:00  INFO 13603 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:05:06.867-06:00  INFO 13603 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:05:06.874-06:00  INFO 13603 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:05:11.896-06:00  INFO 13910 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 13910 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:05:11.900-06:00  INFO 13910 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:05:11.958-06:00  INFO 13910 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:05:11.959-06:00  INFO 13910 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:05:12.769-06:00  INFO 13910 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:05:12.848-06:00  INFO 13910 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:05:13.440-06:00  INFO 13910 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:05:13.456-06:00  INFO 13910 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:05:13.457-06:00  INFO 13910 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:05:13.493-06:00  INFO 13910 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1533 ms
+2026-12-29T20:05:13.669-06:00  INFO 13910 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:05:13.718-06:00  INFO 13910 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:05:14.164-06:00  INFO 13910 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:05:14.190-06:00  INFO 13910 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:05:14.342-06:00  INFO 13910 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@46ceb6c6
+2026-12-29T20:05:14.345-06:00  INFO 13910 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:05:14.417-06:00  WARN 13910 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:05:14.436-06:00  INFO 13910 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:05:15.459-06:00  INFO 13910 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:05:15.471-06:00  INFO 13910 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:05:15.562-06:00  INFO 13910 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:05:15.974-06:00  WARN 13910 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:05:16.359-06:00  INFO 13910 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:05:16.371-06:00  INFO 13910 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.182 seconds (process running for 5.94)
+2026-12-29T20:05:30.160-06:00  INFO 13910 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:05:30.160-06:00  INFO 13910 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:05:30.163-06:00  INFO 13910 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T20:05:30.416-06:00  INFO 13910 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente a guardar {
+  "idClient" : null,
+  "name" : "George",
+  "lastName" : "Harrison",
+  "dni" : "1025467710",
+  "sales" : null,
+  "active" : true
+}
+2026-12-29T20:05:30.517-06:00  INFO 13910 --- [bazar] [http-nio-8081-exec-2] c.g.bazar.service.CustomerService        : Cliente guardado {
+  "idClient" : 602,
+  "name" : "George",
+  "lastName" : "Harrison",
+  "dni" : "1025467710",
+  "sales" : [ ]
+}
+2026-12-29T20:11:36.337-06:00  INFO 13910 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:11:36.342-06:00  INFO 13910 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:11:36.348-06:00  INFO 13910 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:11:36.352-06:00  INFO 13910 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:11:36.366-06:00  INFO 13910 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:39:26.517-06:00  INFO 17118 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 17118 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:39:26.522-06:00  INFO 17118 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:39:26.591-06:00  INFO 17118 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:39:26.592-06:00  INFO 17118 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:39:27.624-06:00  INFO 17118 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:39:27.705-06:00  INFO 17118 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 70 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:39:28.452-06:00  INFO 17118 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:39:28.471-06:00  INFO 17118 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:39:28.472-06:00  INFO 17118 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:39:28.540-06:00  INFO 17118 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1947 ms
+2026-12-29T20:39:28.835-06:00  INFO 17118 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:39:28.912-06:00  INFO 17118 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:39:29.454-06:00  INFO 17118 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:39:29.491-06:00  INFO 17118 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:39:29.696-06:00  INFO 17118 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@42eebb81
+2026-12-29T20:39:29.699-06:00  INFO 17118 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:39:29.788-06:00  WARN 17118 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:39:29.826-06:00  INFO 17118 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:39:31.350-06:00  INFO 17118 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:39:31.363-06:00  INFO 17118 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:39:31.473-06:00  INFO 17118 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:39:31.892-06:00  WARN 17118 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:39:32.446-06:00  INFO 17118 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:39:32.456-06:00  INFO 17118 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 6.643 seconds (process running for 7.277)
+2026-12-29T20:40:09.907-06:00  INFO 17118 --- [bazar] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:40:09.908-06:00  INFO 17118 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:40:09.910-06:00  INFO 17118 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T20:40:35.142-06:00 ERROR 17118 --- [bazar] [http-nio-8081-exec-3] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'java.lang.Long'. Check configuration for 'customerId'] with root cause
+
+jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'java.lang.Long'. Check configuration for 'customerId'
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getExceptionForNullValidator(ConstraintTree.java:99) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getInitializedConstraintValidator(ConstraintTree.java:145) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.constraintvalidation.SimpleConstraintTree.doValidateConstraints(SimpleConstraintTree.java:83) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.constraintvalidation.SimpleConstraintTree.validateConstraints(SimpleConstraintTree.java:40) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.doValidateConstraint(MetaConstraint.java:132) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.validateConstraint(MetaConstraint.java:124) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateMetaConstraint(ValidatorImpl.java:602) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForSingleDefaultGroupElement(ValidatorImpl.java:546) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForDefaultGroup(ValidatorImpl.java:512) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForCurrentGroup(ValidatorImpl.java:448) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateInContext(ValidatorImpl.java:398) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validate(ValidatorImpl.java:170) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.springframework.validation.beanvalidation.SpringValidatorAdapter.validate(SpringValidatorAdapter.java:103) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.validation.autoconfigure.ValidatorAdapter.validate(ValidatorAdapter.java:57) ~[spring-boot-validation-4.1.2.jar:4.1.2]
+	at org.springframework.validation.DataBinder.validate(DataBinder.java:1402) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodArgumentResolver.validateIfApplicable(AbstractMessageConverterMethodArgumentResolver.java:290) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:163) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-12-29T20:41:56.088-06:00  INFO 17118 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:41:56.091-06:00  INFO 17118 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:41:56.096-06:00  INFO 17118 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:41:56.100-06:00  INFO 17118 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:41:56.109-06:00  INFO 17118 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:42:00.068-06:00  INFO 17500 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 17500 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:42:00.072-06:00  INFO 17500 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:42:00.141-06:00  INFO 17500 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:42:00.142-06:00  INFO 17500 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:42:00.930-06:00  INFO 17500 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:42:00.989-06:00  INFO 17500 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:42:01.489-06:00  INFO 17500 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:42:01.504-06:00  INFO 17500 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:42:01.504-06:00  INFO 17500 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:42:01.535-06:00  INFO 17500 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1392 ms
+2026-12-29T20:42:01.694-06:00  INFO 17500 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:42:01.744-06:00  INFO 17500 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:42:02.213-06:00  INFO 17500 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:42:02.255-06:00  INFO 17500 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:42:02.473-06:00  INFO 17500 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@418c6e4
+2026-12-29T20:42:02.475-06:00  INFO 17500 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:42:02.528-06:00  WARN 17500 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:42:02.546-06:00  INFO 17500 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:42:03.757-06:00  INFO 17500 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:42:03.777-06:00  INFO 17500 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:42:03.902-06:00  INFO 17500 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:42:04.359-06:00  WARN 17500 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:42:04.692-06:00  INFO 17500 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:42:04.700-06:00  INFO 17500 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.267 seconds (process running for 5.883)
+2026-12-29T20:42:08.842-06:00  INFO 17500 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:42:08.843-06:00  INFO 17500 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:42:08.845-06:00  INFO 17500 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T20:42:09.031-06:00 ERROR 17500 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'java.util.List<com.granbazar.bazar.dto.NewSaleDetailDTO>'. Check configuration for 'saleDetail'] with root cause
+
+jakarta.validation.UnexpectedTypeException: HV000030: No validator could be found for constraint 'jakarta.validation.constraints.NotBlank' validating type 'java.util.List<com.granbazar.bazar.dto.NewSaleDetailDTO>'. Check configuration for 'saleDetail'
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getExceptionForNullValidator(ConstraintTree.java:99) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.constraintvalidation.ConstraintTree.getInitializedConstraintValidator(ConstraintTree.java:145) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.constraintvalidation.SimpleConstraintTree.doValidateConstraints(SimpleConstraintTree.java:83) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.constraintvalidation.SimpleConstraintTree.validateConstraints(SimpleConstraintTree.java:40) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.doValidateConstraint(MetaConstraint.java:132) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.metadata.core.MetaConstraint.validateConstraint(MetaConstraint.java:124) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateMetaConstraint(ValidatorImpl.java:602) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForSingleDefaultGroupElement(ValidatorImpl.java:546) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForDefaultGroup(ValidatorImpl.java:512) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateConstraintsForCurrentGroup(ValidatorImpl.java:448) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validateInContext(ValidatorImpl.java:398) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.hibernate.validator.internal.engine.ValidatorImpl.validate(ValidatorImpl.java:170) ~[hibernate-validator-9.1.5.Final.jar:9.1.5.Final]
+	at org.springframework.validation.beanvalidation.SpringValidatorAdapter.validate(SpringValidatorAdapter.java:103) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.boot.validation.autoconfigure.ValidatorAdapter.validate(ValidatorAdapter.java:57) ~[spring-boot-validation-4.1.2.jar:4.1.2]
+	at org.springframework.validation.DataBinder.validate(DataBinder.java:1402) ~[spring-context-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodArgumentResolver.validateIfApplicable(AbstractMessageConverterMethodArgumentResolver.java:290) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.resolveArgument(RequestResponseBodyMethodProcessor.java:163) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.method.support.HandlerMethodArgumentResolverComposite.resolveArgument(HandlerMethodArgumentResolverComposite.java:122) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.method.support.InvocableHandlerMethod.getMethodArgumentValues(InvocableHandlerMethod.java:224) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:174) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-12-29T20:42:28.021-06:00  INFO 17500 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:42:28.024-06:00  INFO 17500 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:42:28.031-06:00  INFO 17500 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:42:28.034-06:00  INFO 17500 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:42:28.043-06:00  INFO 17500 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:42:31.982-06:00  INFO 17663 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 17663 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:42:31.986-06:00  INFO 17663 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:42:32.051-06:00  INFO 17663 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:42:32.052-06:00  INFO 17663 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:42:32.806-06:00  INFO 17663 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:42:32.864-06:00  INFO 17663 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:42:33.353-06:00  INFO 17663 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:42:33.366-06:00  INFO 17663 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:42:33.367-06:00  INFO 17663 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:42:33.404-06:00  INFO 17663 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1351 ms
+2026-12-29T20:42:33.558-06:00  INFO 17663 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:42:33.618-06:00  INFO 17663 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:42:33.999-06:00  INFO 17663 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:42:34.028-06:00  INFO 17663 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:42:34.165-06:00  INFO 17663 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@79bebdd9
+2026-12-29T20:42:34.166-06:00  INFO 17663 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:42:34.223-06:00  WARN 17663 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:42:34.247-06:00  INFO 17663 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:42:35.193-06:00  INFO 17663 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:42:35.207-06:00  INFO 17663 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:42:35.284-06:00  INFO 17663 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:42:35.585-06:00  WARN 17663 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:42:35.883-06:00  INFO 17663 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:42:35.889-06:00  INFO 17663 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 4.515 seconds (process running for 5.178)
+2026-12-29T20:42:40.072-06:00  INFO 17663 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:42:40.072-06:00  INFO 17663 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:42:40.075-06:00  INFO 17663 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T20:42:40.237-06:00  INFO 17663 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Iniciando proceso de creación de venta para cliente ID: 602
+2026-12-29T20:42:40.574-06:00  INFO 17663 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Venta guardada {
+  "saleCode" : 402,
+  "saleDate" : "2026-12-29",
+  "total" : 100000.0,
+  "saleDetails" : [ {
+    "idSaleDetail" : 402,
+    "quantityProducts" : 3.0,
+    "unitPrice" : 20000.0,
+    "product" : {
+      "productId" : 102,
+      "name" : " ",
+      "brand" : "Steam z",
+      "cost" : 20000.0,
+      "availableQuantity" : 7.0
+    }
+  }, {
+    "idSaleDetail" : 403,
+    "quantityProducts" : 2.0,
+    "unitPrice" : 20000.0,
+    "product" : {
+      "productId" : 152,
+      "name" : "AlienWare 3000",
+      "brand" : "Dell",
+      "cost" : 20000.0,
+      "availableQuantity" : 3.0
+    }
+  } ]
+}
+2026-12-29T20:47:51.955-06:00  INFO 17663 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:47:51.959-06:00  INFO 17663 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:47:51.963-06:00  INFO 17663 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:47:51.967-06:00  INFO 17663 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:47:51.979-06:00  INFO 17663 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:47:54.428-06:00  INFO 17996 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 17996 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:47:54.431-06:00 DEBUG 17996 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-12-29T20:47:54.432-06:00  INFO 17996 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:47:54.485-06:00  INFO 17996 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:47:54.486-06:00  INFO 17996 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:47:55.228-06:00  INFO 17996 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:47:55.290-06:00  INFO 17996 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 53 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:47:55.812-06:00  INFO 17996 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:47:55.826-06:00  INFO 17996 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:47:55.827-06:00  INFO 17996 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:47:55.858-06:00  INFO 17996 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1372 ms
+2026-12-29T20:47:56.011-06:00  INFO 17996 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:47:56.068-06:00  INFO 17996 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:47:56.428-06:00  INFO 17996 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:47:56.454-06:00  INFO 17996 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:47:56.607-06:00  INFO 17996 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4ad82f5
+2026-12-29T20:47:56.609-06:00  INFO 17996 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:47:56.679-06:00  WARN 17996 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:47:56.703-06:00  INFO 17996 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:47:57.773-06:00  INFO 17996 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:47:57.941-06:00  INFO 17996 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:47:58.025-06:00  INFO 17996 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:47:58.320-06:00  WARN 17996 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:47:58.621-06:00  INFO 17996 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:47:58.627-06:00  INFO 17996 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 4.829 seconds (process running for 5.523)
+2026-12-29T20:48:41.448-06:00  INFO 17996 --- [bazar] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:48:41.448-06:00  INFO 17996 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:48:41.451-06:00  INFO 17996 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T20:48:41.620-06:00  INFO 17996 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Iniciando proceso de creación de venta para cliente ID: 602
+2026-12-29T20:48:41.659-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : select c1_0.id_cliente,c1_0.activo,c1_0.dni,c1_0.apellido,c1_0.nombre from cliente c1_0 where c1_0.id_cliente=?
+2026-12-29T20:48:41.753-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : select s1_0.id_cliente,s1_0.codigo_venta,s1_0.activo,s1_0.fecha_venta,s1_0.total from venta s1_0 where s1_0.id_cliente=?
+2026-12-29T20:48:41.765-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : select sd1_0.codigo_venta,sd1_0.id_detalle_venta,p1_0.codigo_producto,p1_0.activo,p1_0.cantidad_disponible,p1_0.marca,p1_0.costo,p1_0.nombre,sd1_0.cantidad_productos,sd1_0.precio_unitario from detalle_venta sd1_0 left join producto p1_0 on p1_0.codigo_producto=sd1_0.codigo_producto where sd1_0.codigo_venta=?
+2026-12-29T20:48:41.807-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Cliente encontrado
+2026-12-29T20:48:41.808-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Procesando producto ID: 102, cantidad solicitada: 1.0
+2026-12-29T20:48:41.842-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : update producto set activo=?,cantidad_disponible=?,marca=?,costo=?,nombre=? where codigo_producto=?
+2026-12-29T20:48:41.852-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Inventario actualizado. Producto:  , cantidad solicitada: 1.0 ,inventario restante: 6.0
+2026-12-29T20:48:41.853-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Procesando producto ID: 152, cantidad solicitada: 2.0
+2026-12-29T20:48:41.857-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : update producto set activo=?,cantidad_disponible=?,marca=?,costo=?,nombre=? where codigo_producto=?
+2026-12-29T20:48:41.861-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Inventario actualizado. Producto: AlienWare 3000, cantidad solicitada: 2.0 ,inventario restante: 1.0
+2026-12-29T20:48:41.869-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : select next_val as id_val from venta_seq for update
+2026-12-29T20:48:41.870-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : update venta_seq set next_val= ? where next_val=?
+2026-12-29T20:48:41.881-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : select next_val as id_val from detalle_venta_seq for update
+2026-12-29T20:48:41.883-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : update detalle_venta_seq set next_val= ? where next_val=?
+2026-12-29T20:48:41.894-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : insert into venta (id_cliente,activo,fecha_venta,total,codigo_venta) values (?,?,?,?,?)
+2026-12-29T20:48:41.903-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : insert into detalle_venta (codigo_producto,cantidad_productos,codigo_venta,precio_unitario,id_detalle_venta) values (?,?,?,?,?)
+2026-12-29T20:48:41.906-06:00 DEBUG 17996 --- [bazar] [http-nio-8081-exec-1] org.hibernate.SQL                        : insert into detalle_venta (codigo_producto,cantidad_productos,codigo_venta,precio_unitario,id_detalle_venta) values (?,?,?,?,?)
+2026-12-29T20:48:41.917-06:00  INFO 17996 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Venta guardada {
+  "saleCode" : 452,
+  "saleDate" : "2026-12-29",
+  "total" : 60000.0,
+  "saleDetails" : [ {
+    "idSaleDetail" : 452,
+    "quantityProducts" : 1.0,
+    "unitPrice" : 20000.0,
+    "product" : {
+      "productId" : 102,
+      "name" : " ",
+      "brand" : "Steam z",
+      "cost" : 20000.0,
+      "availableQuantity" : 6.0
+    }
+  }, {
+    "idSaleDetail" : 453,
+    "quantityProducts" : 2.0,
+    "unitPrice" : 20000.0,
+    "product" : {
+      "productId" : 152,
+      "name" : "AlienWare 3000",
+      "brand" : "Dell",
+      "cost" : 20000.0,
+      "availableQuantity" : 1.0
+    }
+  } ]
+}
+2026-12-29T20:49:28.787-06:00  INFO 17996 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:49:28.789-06:00  INFO 17996 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:49:28.795-06:00  INFO 17996 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:49:28.801-06:00  INFO 17996 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:49:28.808-06:00  INFO 17996 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:49:31.389-06:00  INFO 18195 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 18195 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:49:31.393-06:00 DEBUG 18195 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-12-29T20:49:31.394-06:00  INFO 18195 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:49:31.472-06:00  INFO 18195 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:49:31.473-06:00  INFO 18195 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:49:32.345-06:00  INFO 18195 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:49:32.424-06:00  INFO 18195 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 67 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:49:33.042-06:00  INFO 18195 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:49:33.059-06:00  INFO 18195 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:49:33.059-06:00  INFO 18195 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:49:33.101-06:00  INFO 18195 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1627 ms
+2026-12-29T20:49:33.297-06:00  INFO 18195 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:49:33.346-06:00  INFO 18195 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:49:33.811-06:00  INFO 18195 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:49:33.839-06:00  INFO 18195 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:49:33.992-06:00  INFO 18195 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@302de88d
+2026-12-29T20:49:33.993-06:00  INFO 18195 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:49:34.057-06:00  WARN 18195 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:49:34.082-06:00  INFO 18195 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:49:35.085-06:00  INFO 18195 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:49:35.220-06:00  INFO 18195 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:49:35.302-06:00  INFO 18195 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:49:35.601-06:00  WARN 18195 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:49:35.913-06:00  INFO 18195 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:49:35.921-06:00  INFO 18195 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 5.391 seconds (process running for 5.997)
+2026-12-29T20:49:48.807-06:00  INFO 18195 --- [bazar] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:49:48.808-06:00  INFO 18195 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:49:48.810-06:00  INFO 18195 --- [bazar] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T20:49:48.970-06:00  INFO 18195 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Iniciando proceso de creación de venta para cliente ID: 602
+2026-12-29T20:49:49.006-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : select c1_0.id_cliente,c1_0.activo,c1_0.dni,c1_0.apellido,c1_0.nombre from cliente c1_0 where c1_0.id_cliente=?
+2026-12-29T20:49:49.054-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : select s1_0.id_cliente,s1_0.codigo_venta,s1_0.activo,s1_0.fecha_venta,s1_0.total from venta s1_0 where s1_0.id_cliente=?
+2026-12-29T20:49:49.066-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : select sd1_0.codigo_venta,sd1_0.id_detalle_venta,p1_0.codigo_producto,p1_0.activo,p1_0.cantidad_disponible,p1_0.marca,p1_0.costo,p1_0.nombre,sd1_0.cantidad_productos,sd1_0.precio_unitario from detalle_venta sd1_0 left join producto p1_0 on p1_0.codigo_producto=sd1_0.codigo_producto where sd1_0.codigo_venta=?
+2026-12-29T20:49:49.070-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : select sd1_0.codigo_venta,sd1_0.id_detalle_venta,p1_0.codigo_producto,p1_0.activo,p1_0.cantidad_disponible,p1_0.marca,p1_0.costo,p1_0.nombre,sd1_0.cantidad_productos,sd1_0.precio_unitario from detalle_venta sd1_0 left join producto p1_0 on p1_0.codigo_producto=sd1_0.codigo_producto where sd1_0.codigo_venta=?
+2026-12-29T20:49:49.114-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Cliente encontrado
+2026-12-29T20:49:49.114-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Procesando producto ID: 102, cantidad solicitada: 1.0
+2026-12-29T20:49:49.148-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : update producto set activo=?,cantidad_disponible=?,marca=?,costo=?,nombre=? where codigo_producto=?
+2026-12-29T20:49:49.156-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Inventario actualizado. Producto:  , cantidad solicitada: 1.0 ,inventario restante: 5.0
+2026-12-29T20:49:49.156-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Procesando producto ID: 152, cantidad solicitada: 1.0
+2026-12-29T20:49:49.160-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : update producto set activo=?,cantidad_disponible=?,marca=?,costo=?,nombre=? where codigo_producto=?
+2026-12-29T20:49:49.164-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Inventario actualizado. Producto: AlienWare 3000, cantidad solicitada: 1.0 ,inventario restante: 0.0
+2026-12-29T20:49:49.170-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : select next_val as id_val from venta_seq for update
+2026-12-29T20:49:49.171-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : update venta_seq set next_val= ? where next_val=?
+2026-12-29T20:49:49.180-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : select next_val as id_val from detalle_venta_seq for update
+2026-12-29T20:49:49.182-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : update detalle_venta_seq set next_val= ? where next_val=?
+2026-12-29T20:49:49.191-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : insert into venta (id_cliente,activo,fecha_venta,total,codigo_venta) values (?,?,?,?,?)
+2026-12-29T20:49:49.198-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : insert into detalle_venta (codigo_producto,cantidad_productos,codigo_venta,precio_unitario,id_detalle_venta) values (?,?,?,?,?)
+2026-12-29T20:49:49.200-06:00 DEBUG 18195 --- [bazar] [http-nio-8081-exec-2] org.hibernate.SQL                        : insert into detalle_venta (codigo_producto,cantidad_productos,codigo_venta,precio_unitario,id_detalle_venta) values (?,?,?,?,?)
+2026-12-29T20:49:49.215-06:00  INFO 18195 --- [bazar] [http-nio-8081-exec-2] c.granbazar.bazar.service.SaleService    : Venta guardada {
+  "saleCode" : 502,
+  "saleDate" : "2026-12-29",
+  "total" : 40000.0,
+  "saleDetails" : [ {
+    "idSaleDetail" : 502,
+    "quantityProducts" : 1.0,
+    "unitPrice" : 20000.0,
+    "product" : {
+      "productId" : 102,
+      "name" : " ",
+      "brand" : "Steam z",
+      "cost" : 20000.0,
+      "availableQuantity" : 5.0
+    }
+  }, {
+    "idSaleDetail" : 503,
+    "quantityProducts" : 1.0,
+    "unitPrice" : 20000.0,
+    "product" : {
+      "productId" : 152,
+      "name" : "AlienWare 3000",
+      "brand" : "Dell",
+      "cost" : 20000.0,
+      "availableQuantity" : 0.0
+    }
+  } ]
+}
+2026-12-29T20:51:02.630-06:00  INFO 18195 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:51:02.633-06:00  INFO 18195 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:51:02.637-06:00  INFO 18195 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:51:02.641-06:00  INFO 18195 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:51:02.653-06:00  INFO 18195 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-29T20:51:05.113-06:00  INFO 18415 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Starting BazarApplication using Java 17.0.21.1 with PID 18415 (/home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar/target/classes started by elias in /home/elias/Documentos/Documents old system/TodoCode Proyecto Final Bazar/bazar)
+2026-12-29T20:51:05.117-06:00 DEBUG 18415 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Running with Spring Boot v4.1.2, Spring v7.0.10
+2026-12-29T20:51:05.118-06:00  INFO 18415 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-29T20:51:05.190-06:00  INFO 18415 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-12-29T20:51:05.190-06:00  INFO 18415 --- [bazar] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-12-29T20:51:05.944-06:00  INFO 18415 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-29T20:51:06.004-06:00  INFO 18415 --- [bazar] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 51 ms. Found 4 JPA repository interfaces.
+2026-12-29T20:51:06.486-06:00  INFO 18415 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-12-29T20:51:06.500-06:00  INFO 18415 --- [bazar] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-29T20:51:06.501-06:00  INFO 18415 --- [bazar] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-29T20:51:06.533-06:00  INFO 18415 --- [bazar] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1342 ms
+2026-12-29T20:51:06.692-06:00  INFO 18415 --- [bazar] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-12-29T20:51:06.739-06:00  INFO 18415 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-12-29T20:51:07.104-06:00  INFO 18415 --- [bazar] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-29T20:51:07.132-06:00  INFO 18415 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-29T20:51:07.270-06:00  INFO 18415 --- [bazar] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5cd528c1
+2026-12-29T20:51:07.272-06:00  INFO 18415 --- [bazar] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-29T20:51:07.324-06:00  WARN 18415 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000511: The 5.5.5 version for [org.hibernate.dialect.MySQLDialect] is no longer supported, hence certain features may not work properly.The minimum supported version is 8.0.0. Check the community dialects project for available legacy versions.
+2026-12-29T20:51:07.347-06:00  INFO 18415 --- [bazar] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/bazar?useSSL=false&serverTimezone=UTC]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 5.5.5
+	Default catalog/schema: bazar/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-29T20:51:08.358-06:00  INFO 18415 --- [bazar] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-29T20:51:08.488-06:00  INFO 18415 --- [bazar] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:51:08.574-06:00  INFO 18415 --- [bazar] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-29T20:51:08.921-06:00  WARN 18415 --- [bazar] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-29T20:51:09.240-06:00  INFO 18415 --- [bazar] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-12-29T20:51:09.251-06:00  INFO 18415 --- [bazar] [restartedMain] com.granbazar.bazar.BazarApplication     : Started BazarApplication in 4.814 seconds (process running for 5.498)
+2026-12-29T20:51:13.036-06:00  INFO 18415 --- [bazar] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-29T20:51:13.036-06:00  INFO 18415 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-29T20:51:13.038-06:00  INFO 18415 --- [bazar] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-29T20:51:13.211-06:00  INFO 18415 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Iniciando proceso de creación de venta para cliente ID: 602
+2026-12-29T20:51:13.413-06:00 DEBUG 18415 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Cliente encontrado
+2026-12-29T20:51:13.414-06:00 DEBUG 18415 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Procesando producto ID: 102, cantidad solicitada: 1.0
+2026-12-29T20:51:13.483-06:00 DEBUG 18415 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Inventario actualizado. Producto:  , cantidad solicitada: 1.0 ,inventario restante: 4.0
+2026-12-29T20:51:13.483-06:00 DEBUG 18415 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : Procesando producto ID: 152, cantidad solicitada: 0.0
+2026-12-29T20:51:13.485-06:00  WARN 18415 --- [bazar] [http-nio-8081-exec-1] c.granbazar.bazar.service.SaleService    : La cantidad 0.0 es inválida para esta operación
+2026-12-29T20:51:13.489-06:00 ERROR 18415 --- [bazar] [http-nio-8081-exec-1] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.RuntimeException: La cantidad de productos de AlienWare 3000 a solicitar debe ser mayor a cero] with root cause
+
+java.lang.RuntimeException: La cantidad de productos de AlienWare 3000 a solicitar debe ser mayor a cero
+	at com.granbazar.bazar.service.SaleService.newSale(SaleService.java:92) ~[classes/:na]
+	at com.granbazar.bazar.controller.SaleController.newSale(SaleController.java:24) ~[classes/:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:252) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:903) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:649) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874) ~[spring-webmvc-7.0.10.jar:7.0.10]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710) ~[tomcat-embed-core-11.0.27.jar:6.1]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:132) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:59) ~[tomcat-embed-websocket-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-7.0.10.jar:7.0.10]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:111) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:164) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:540) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:86) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:347) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:411) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:71) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:1308) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:2202) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:947) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:481) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:74) ~[tomcat-embed-core-11.0.27.jar:11.0.27]
+	at java.base/java.lang.Thread.run(Thread.java:840) ~[na:na]
+
+2026-12-29T20:51:32.348-06:00  INFO 18415 --- [bazar] [http-nio-8081-exec-4] c.granbazar.bazar.service.SaleService    : Iniciando proceso de creación de venta para cliente ID: 602
+2026-12-29T20:51:32.368-06:00 DEBUG 18415 --- [bazar] [http-nio-8081-exec-4] c.granbazar.bazar.service.SaleService    : Cliente encontrado
+2026-12-29T20:51:32.369-06:00 DEBUG 18415 --- [bazar] [http-nio-8081-exec-4] c.granbazar.bazar.service.SaleService    : Procesando producto ID: 102, cantidad solicitada: 1.0
+2026-12-29T20:51:32.387-06:00 DEBUG 18415 --- [bazar] [http-nio-8081-exec-4] c.granbazar.bazar.service.SaleService    : Inventario actualizado. Producto:  , cantidad solicitada: 1.0 ,inventario restante: 3.0
+2026-12-29T20:51:32.422-06:00  INFO 18415 --- [bazar] [http-nio-8081-exec-4] c.granbazar.bazar.service.SaleService    : Venta guardada {
+  "saleCode" : 552,
+  "saleDate" : "2026-12-29",
+  "total" : 20000.0,
+  "saleDetails" : [ {
+    "idSaleDetail" : 552,
+    "quantityProducts" : 1.0,
+    "unitPrice" : 20000.0,
+    "product" : {
+      "productId" : 102,
+      "name" : " ",
+      "brand" : "Steam z",
+      "cost" : 20000.0,
+      "availableQuantity" : 3.0
+    }
+  } ]
+}
+2026-12-29T20:51:52.077-06:00  INFO 18415 --- [bazar] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-29T20:51:52.081-06:00  INFO 18415 --- [bazar] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-29T20:51:52.086-06:00  INFO 18415 --- [bazar] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-29T20:51:52.090-06:00  INFO 18415 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-29T20:51:52.102-06:00  INFO 18415 --- [bazar] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

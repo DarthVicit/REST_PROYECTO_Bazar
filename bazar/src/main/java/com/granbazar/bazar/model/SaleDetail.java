@@ -3,10 +3,7 @@ package com.granbazar.bazar.model;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 @Entity
 @Table(name = "detalle_venta")
@@ -14,6 +11,8 @@ import lombok.Setter;
 @NoArgsConstructor
 @Setter
 @Getter
+@ToString
+
 public class SaleDetail {
 
     @Id

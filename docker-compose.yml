@@ -1,0 +1,34 @@
+version:  '3'
+
+services:
+  app_bazar:
+    build:  bazar
+    mem_limit:  512m
+    ports:
+      -  "8080:8080"
+    environment:
+      DB_URL:  jdbc:mysql://bazar_db:3306/bazar?createDatabaseIfNotExist=true&serverTimezone=UTC
+      DB_USERNAME:  root
+      DB_PASSWORD:  DarthVicit
+    restart:  always
+    depends_on:
+      bazar_db:
+        condition:  service_healthy
+  bazar_db:
+    image:  mysql:8.4
+    ports:
+      -  "3307:3306"
+    environment:
+      MYSQL_ROOT_PASSWORD:  DarthVicit
+      MYSQL_PASSWORD:  DarkSide
+      MYSQL_DATABASE:  bazar
+    restart:  always
+    healthcheck:
+      test:  ["CMD",  "mysqladmin",  "ping",  "-h",  "localhost"]
+      timeout:  10s
+      retries:  10
+    volumes:
+      -  mysql_data:/var/lib/mysql
+volumes:
+  mysql_data:
+    

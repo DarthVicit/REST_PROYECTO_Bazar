@@ -1,10 +1,7 @@
 package com.granbazar.bazar.model;
 
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 @Entity
 @Table(name="producto")
@@ -12,6 +9,7 @@ import lombok.Setter;
 @Setter
 @NoArgsConstructor
 @AllArgsConstructor
+@ToString
 
 public class Product {
     @Id
@@ -28,5 +26,12 @@ public class Product {
     Double availableQuantity;
     @Column(name="activo", nullable = false)
     private Boolean active=true;
+
+    @PrePersist
+    public void prePersist() {
+        if (active == null) {
+            active = true;
+        }
+    }
 
 }

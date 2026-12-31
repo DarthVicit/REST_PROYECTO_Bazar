@@ -2,10 +2,7 @@ package com.granbazar.bazar.model;
 
 import com.fasterxml.jackson.annotation.JsonManagedReference;
 import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Getter;
-import lombok.NoArgsConstructor;
-import lombok.Setter;
+import lombok.*;
 
 import java.util.List;
 
@@ -15,6 +12,7 @@ import java.util.List;
 @AllArgsConstructor
 @Setter
 @Getter
+@ToString
 public class Customer {
     @Id
     @Column(name="id_cliente")
@@ -31,6 +29,12 @@ public class Customer {
     private List<Sale> sales;
     @Column(name="activo", nullable = false)
     private Boolean active=true;
+    @PrePersist
+    public void prePersist() {
+        if (active == null) {
+            active = true;
+        }
+    }
 
 
 
